@@ -60,3 +60,9 @@ Backa: kopiera `originals/<skill>/SKILL.md` över den installerade. Diff per ski
 - hitta-leads: oförändrad (har redan bra triggers, inget Kundmappen-block, betyg 8).
 - Skillarnas sakinnehåll i övrigt orört. Ingen testkörning.
 - efter-samtal (ca 16 000 tecken), frontendgranskning (ca 20 500) och startprompt (ca 15 000) överskrider forbattras eget tak på ca 9 000 tecken per skill. Jag har inte delat dem, det vore en större ombyggnad.
+
+# Testresultat (omgång 3)
+- Statiska kontroller: alla 11 skills har oförändrat namn och giltig frontmatter. Borttagna rader är bara de avsedda (kundnamn, kopierade Haiku-regler, långa Kundmappen-block).
+- Triggertest (simulerat av Sonnet som läser beskrivningar, 28 meddelanden, 1 körning): gamla beskrivningar 26/28, nya 28/28. De två som rättades: "kan vi starta bygget" (gamla gav underlag, nya startprompt) och ett flerstegsbygge (gamla gav ingen skill, nya fable-playbook). Rådata i test/result-trigger-*.json.
+- Provkörning efter-samtal (1 körning per version, inga verktyg): gammal 270 ord (bröt sin egen 250-gräns), ny 295 ord (inom 300). Båda: rätt pris, villkor, grafisk-manual-fråga först, ingen fråga om redan känd info. Rådata i test/mail-*.txt.
+- Ej testat: leverans-planen, startprompt, frontendgranskning, forbattra, underlag, agaroverforing, kreditdisciplin, trappa, shopify-mejlmallar i faktisk drift (kräver Mac, Gmail, Lovable, Shopify).
