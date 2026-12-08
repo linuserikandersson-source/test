@@ -1,0 +1,46 @@
+--- originals/leverans/SKILL.md	2026-12-08 09:57:27.215923268 +0000
++++ nya/leverans/SKILL.md	2026-12-08 09:57:27.321199412 +0000
+@@ -1,6 +1,6 @@
+ ---
+ name: "leverans"
+-description: "Planerar och kontrollerar domänbyte, DNS, mejl (Lovable Emails/M365) och överlämning när en kundsajt i Lovable ska lanseras, utan att kundens mejl går sönder."
++description: "Planerar och kontrollerar domänbyte, DNS, mejl (Lovable Emails/M365) och överlämning när en kundsajt i Lovable ska lanseras, utan att kundens mejl går sönder, och skriver överlämningsmejl och fakturaunderlag. Använd vid /leverans och när en sajt ska \"lanseras\", \"peka domänen\", \"byta DNS\", \"gå live\" eller när kunden sagt ja till demon."
+ ---
+ 
+ Version 2026-12-06. Enda källan: ~/Hemsida/skills/leverans/SKILL.md. Ändra här och ladda upp till claude.ai.
+@@ -11,15 +11,15 @@
+ 
+ Roll: planerare och kontrollant. Du ändrar ALDRIG DNS, mejlkonton eller kundens Microsoft 365. Linus lägger in posterna; du inventerar före, skriver exakt plan, kontrollerar efter och skriver överlämningen. Kör helst på Sonnet.
+ 
+-Varför: hos Projektpartner skapades ett mejlkonto i Loopias Kundzon som satte Loopias MX på roten och kapade kundens M365-mejl. Ingen hade sparat hur DNS såg ut innan. Den här skillen finns för att det aldrig ska hända igen.
++Varför: hos en tidigare kund skapades ett mejlkonto i Loopias Kundzon som satte Loopias MX på roten och kapade kundens M365-mejl. Ingen hade sparat hur DNS såg ut innan. Den här skillen finns för att det aldrig ska hända igen.
+ 
+ ## Kundmappen (samma i alla hemsideskills)
+-Alla kunder står i ~/Hemsida/kunder/kunder.md. En kund har en mapp ~/Hemsida/kunder/<Firma>/. Läs i den här ordningen innan du gör något: kundkort.md (allt vi vet, med källa och datum), logg.md (vad som hänt och var du fortsätter), fragor.md (obesvarade frågor till kunden) och kundens Gmail-tråd (search_threads from:<adress> OR to:<adress>, get_thread). Fråga aldrig om sådant som redan står där eller i tråden.
+-- Nytt från kunden (svar, fakta, beslut): in i kundkortet med källa och datum, frågan bort ur fragor.md, en rad i logg.md.
+-- Ny fråga till kunden: in i fragor.md (fråga | varför | hindrar | ställd). Ställs den i ett mejl: skriv datum och mejlfil som ställd.
++Kunderna står i ~/Hemsida/kunder/kunder.md, varje kund har mappen ~/Hemsida/kunder/<Firma>/. Läs först kundkort.md, logg.md, fragor.md och kundens Gmail-tråd (search_threads from:<adress> OR to:<adress>, get_thread), och fråga aldrig om sådant som redan står där.
++- Nytt från kunden: in i kundkortet med källa och datum, frågan bort ur fragor.md, en rad i logg.md.
++- Ny fråga: in i fragor.md (fråga | varför | hindrar | ställd), med datum och mejlfil när den ställts.
+ - Ändras status, kontaktperson, telefon, mejl eller antal öppna frågor: uppdatera också kundens rad i kunder.md.
+-- Uppgifter om en kund skrivs bara i den kundens mapp, aldrig i skills, regler eller en annan kunds mapp.
+-- Skapas eller uppdateras en kundmapp: leta först efter frågelistor och mejl som redan skickats till kunden (projekttrådar, uppladdningar i _uppladdning/, Gmail-utkast och skickade mejl) och för in varje fråga i fragor.md. Hittas ingen: fråga Linus om det finns en innan fragor.md kallas komplett. fragor.md har alla frågor till kunden, inte bara granskningsfynd.
++- Kunduppgifter skrivs bara i kundens egen mapp, aldrig i skills, regler eller en annan kunds mapp.
++- Skapas eller uppdateras en kundmapp: leta först efter frågelistor och mejl som redan skickats (projekttrådar, _uppladdning/, Gmail-utkast och skickade mejl) och för in dem i fragor.md. Hittas ingen: fråga Linus innan fragor.md kallas komplett.
+ 
+ ## Logg
+ Bara `~/Hemsida/kunder/<Firma>/logg.md` är logg. Kundkortet håller bara aktuell status. Läs logg.md först: den visar vilka DNS-poster som redan lagts in och vilken etapp som är klar. Skriv en rad vid varje kontrollpunkt (inventering klar, plan godkänd, posterna inlagda, kontroll klar, överlämningsmejl skrivet): `ÅÅÅÅ-MM-DD | leverans | <vad som gjordes, inklusive DNS-ändringar och kontrollresultat> | <vad som väntar>`.
+@@ -125,10 +125,10 @@
+ 
+ Allt går tillbaka med inventeringsfilen: lägg in de gamla värdena igen.
+ 
+-## Kända kunder
++## Lärdomar från tidigare leveranser (kundspecifikt står i kundens logg.md)
+ 
+-- **Projektpartner (projektpartnerab.se):** DNS hos Loopia, mejl i kundens M365 (MX `10 projektpartnerab-se.mail.protection.outlook.com`). Linus har inte M365-admin. Historik: Loopia-mejlkonto kapade MX; info@ gav 550 5.4.1 tills adressen fanns i M365.
+-- **Malmö Badminton Center (malmobadmintoncenter.se):** DNS hos Loopia. Domänen ska peka på Lovable, INTE Shopify. Shopify-butiken behöver ingen egen domän för kassan. Kontrollera vem som sköter mejlen innan något ändras.
++- Kund med mejl i Microsoft 365 där Linus saknar admin: MX pekar på `*.mail.protection.outlook.com` och rörs aldrig. Studsar `550 5.4.1 Recipient address rejected` har kunden inte skapat adressen i M365. Det är inte DNS.
++- Har kunden också en Shopify-butik ska domänen peka på Lovable, inte Shopify. Butiken behöver ingen egen domän för kassan. Kontrollera vem som sköter mejlen innan något ändras.
+ 
+ ## Avslut
+ 

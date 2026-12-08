@@ -1,0 +1,37 @@
+--- originals/efter-samtal/SKILL.md	2026-12-08 09:57:27.220059901 +0000
++++ nya/efter-samtal/SKILL.md	2026-12-08 09:57:27.321482874 +0000
+@@ -1,6 +1,6 @@
+ ---
+ name: "efter-samtal"
+-description: "Uppdaterar kundkortet efter ett säljsamtal och skriver mejlutkastet till kunden (eller demomejlet när demon är klar)."
++description: "Uppdaterar kundkortet efter ett säljsamtal och skriver bekräftelsemejlet med frågor till kunden (läge A), eller demomejlet när demon är klar (läge B). Använd vid /efter-samtal och när Linus just pratat med en lead eller kund (\"jag ringde X\", \"de sa ja\", \"kanske\", \"nej tack\", dikterade samtalsanteckningar) eller när demon är granskad och ska skickas."
+ ---
+ 
+ Version 2026-12-06. Enda källan: ~/Hemsida/skills/efter-samtal/SKILL.md. Ändra här och ladda upp till claude.ai.
+@@ -10,12 +10,12 @@
+ Kedjan: /leads, Linus ringer, **/efter-samtal**, /underlag, /startprompt, bygg i Lovable, /frontendgranskning, demo (**/efter-samtal läge B**), /leverans, /agaroverforing, /forbattra.
+ 
+ ## Kundmappen (samma i alla hemsideskills)
+-Alla kunder står i ~/Hemsida/kunder/kunder.md. En kund har en mapp ~/Hemsida/kunder/<Firma>/. Läs i den här ordningen innan du gör något: kundkort.md (allt vi vet, med källa och datum), logg.md (vad som hänt och var du fortsätter), fragor.md (obesvarade frågor till kunden) och kundens Gmail-tråd (search_threads from:<adress> OR to:<adress>, get_thread). Fråga aldrig om sådant som redan står där eller i tråden.
+-- Nytt från kunden (svar, fakta, beslut): in i kundkortet med källa och datum, frågan bort ur fragor.md, en rad i logg.md.
+-- Ny fråga till kunden: in i fragor.md (fråga | varför | hindrar | ställd). Ställs den i ett mejl: skriv datum och mejlfil som ställd.
++Kunderna står i ~/Hemsida/kunder/kunder.md, varje kund har mappen ~/Hemsida/kunder/<Firma>/. Läs först kundkort.md, logg.md, fragor.md och kundens Gmail-tråd (search_threads from:<adress> OR to:<adress>, get_thread), och fråga aldrig om sådant som redan står där.
++- Nytt från kunden: in i kundkortet med källa och datum, frågan bort ur fragor.md, en rad i logg.md.
++- Ny fråga: in i fragor.md (fråga | varför | hindrar | ställd), med datum och mejlfil när den ställts.
+ - Ändras status, kontaktperson, telefon, mejl eller antal öppna frågor: uppdatera också kundens rad i kunder.md.
+-- Uppgifter om en kund skrivs bara i den kundens mapp, aldrig i skills, regler eller en annan kunds mapp.
+-- Skapas eller uppdateras en kundmapp: leta först efter frågelistor och mejl som redan skickats till kunden (projekttrådar, uppladdningar i _uppladdning/, Gmail-utkast och skickade mejl) och för in varje fråga i fragor.md. Hittas ingen: fråga Linus om det finns en innan fragor.md kallas komplett. fragor.md har alla frågor till kunden, inte bara granskningsfynd.
++- Kunduppgifter skrivs bara i kundens egen mapp, aldrig i skills, regler eller en annan kunds mapp.
++- Skapas eller uppdateras en kundmapp: leta först efter frågelistor och mejl som redan skickats (projekttrådar, _uppladdning/, Gmail-utkast och skickade mejl) och för in dem i fragor.md. Hittas ingen: fråga Linus innan fragor.md kallas komplett.
+ 
+ ## Först
+ 1. Kundmapp: ~/Hemsida/kunder/<Firma>/. Saknas åtkomst, kör request_cowork_directory.
+@@ -95,7 +95,7 @@
+ - Är domän och inloggning okända: fråga 6 är obligatorisk. Varför: domäninloggningen är det som stoppar lanseringen om den frågas för sent.
+ 
+ ### Ton
+-Kort och personligt, som en ung företagare som just ringt. Inte säljigt. Max 250 ord inklusive frågelistan, räkna dem (en full lista med åtta frågor ligger på ca 250 med hälsning). Blir det över: stryk först frågor som kundkortet eller "Linus har hämtat" redan besvarar och korta sedan. Fråga 1 stryks aldrig och står alltid först. Inga AI-fraser: "Jag hoppas detta mejl finner dig väl", "sömlöst", "skräddarsydd lösning", "i dagens digitala värld". Inga tankstreck. Telefon och mejl skrivs i visningsformat.
++Kort och personligt, som en ung företagare som just ringt. Inte säljigt. Max 300 ord inklusive frågelistan, räkna dem (processen, priset, villkoren och åtta frågor ryms inte i 250). Blir det över: stryk först frågor som kundkortet eller "Linus har hämtat" redan besvarar och korta sedan. Fråga 1 stryks aldrig och står alltid först. Inga AI-fraser: "Jag hoppas detta mejl finner dig väl", "sömlöst", "skräddarsydd lösning", "i dagens digitala värld". Inga tankstreck. Telefon och mejl skrivs i visningsformat.
+ 
+ ## Läge B: demon är klar
+ Indata: demolänk. Demon skickas efter frontendgranskningen. Kräver Status granskad i kundkortet. Är den inte det: stanna och säg det till Linus.

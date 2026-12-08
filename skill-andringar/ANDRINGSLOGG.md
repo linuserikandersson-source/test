@@ -36,3 +36,27 @@ Backa en skill: kopiera `originals/<skill>/SKILL.md` över den installerade. Nam
 - Ingen sammanslagning av skills.
 - Samma Kundmappen-block ligger kvar i långt format i efter-samtal, startprompt, frontendgranskning, leverans och forbattra (de var över 7).
 - Ingen testkörning av skillarna, bara textändringar.
+
+# Omgång 2: resten av kedjan
+
+Backa: kopiera `originals/<skill>/SKILL.md` över den installerade. Diff per skill i `diff-<skill>.txt`.
+
+## leverans
+- Description: triggers ("lanseras", "peka domänen", "gå live", kunden sagt ja till demon).
+- Kundmappen-blocket komprimerat, samma regler.
+- Avsnittet "Kända kunder" (kundnamn, domäner, MX-värden) ersatt av "Lärdomar från tidigare leveranser" utan namn. Samma två lärdomar finns kvar: M365-mejl/550 5.4.1, och Lovable-ska-peka-på-Lovable-inte-Shopify.
+- Intro-meningen utan kundnamn.
+
+## efter-samtal
+- Description: triggers för samtalsanteckningar ("jag ringde X", "de sa ja", "kanske", "nej tack").
+- Kundmappen-blocket komprimerat.
+- **Omdömesändring:** ordgränsen för kundmejlet 250 -> 300 ord. Skälet: process, pris, villkor och åtta frågor ryms inte i 250. Backa denna rad om du vill behålla 250.
+
+## startprompt, frontendgranskning, forbattra
+- Description: triggers så de startar utan exakt kommando.
+- Kundmappen-blocket komprimerat, samma regler.
+
+## Inte gjort
+- hitta-leads: oförändrad (har redan bra triggers, inget Kundmappen-block, betyg 8).
+- Skillarnas sakinnehåll i övrigt orört. Ingen testkörning.
+- efter-samtal (ca 16 000 tecken), frontendgranskning (ca 20 500) och startprompt (ca 15 000) överskrider forbattras eget tak på ca 9 000 tecken per skill. Jag har inte delat dem, det vore en större ombyggnad.
