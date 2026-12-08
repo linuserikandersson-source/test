@@ -1,0 +1,28 @@
+1. ringde precis Mikael på en plåtfirma i Lund, de sa ja och vill ha ny sajt. har ingen vektorlogga tror jag. kan du uppdatera kundkortet
+2. kunden mailade över 14 bilder och en pdf som verkar vara en grafisk manual, har vi nog för att börja bygga?
+3. kunden har inte svarat på en vecka, kan du skriva en påminnelse
+4. allt underlag är klart för bygg-firman, skriv prompten till Lovable
+5. kan vi starta bygget av snickarsajten nu
+6. sajten är byggd i Lovable, kolla den innan jag visar kunden
+7. mät sidan mot mina designregler och rätta felen
+8. kunden gillade demon så nu ska domänen peka på Lovable och vi går live
+9. kundens mejl ligger i Microsoft 365 och jag ska byta DNS, vad gör jag först
+10. kunden ska få sajten på sitt eget Lovable-konto, hur gör vi
+11. mejlet blev för långt igen, se till att kedjan alltid frågar efter logga i vektorformat framöver
+12. hitta 10 nya leads i Skåne som saknar hemsida
+13. jag vill ändra texten i orderbekräftelsen i Shopify så den nämner hämtning i hallen
+14. lägg upp Astrox 88S Pro i webshopen, 2 499 kr
+15. lägg 20 procent på alla racketar till och med söndag
+16. planera och bygg hela kundsajten med opus som planerar och sonnet som bygger
+17. jag ska köra en stor uppgift med flera agenter, hur håller jag nere kostnaden
+18. bygg en betalningsflöde med tre steg, tester och dokumentation i vårt repo
+19. morgonbrief
+20. chatten är för lång, jag vill börja om i en ny
+21. vad är fotosyntes
+22. ändra knappen på startsidan så den blir grön
+23. vad kostar Lovable per månad
+24. skriv ett kort sms till kunden att jag är 10 minuter sen
+25. fixa ett typfel i min tsconfig.json
+26. ska jag välja Shopify eller WooCommerce för en liten klubbshop
+27. kunden undrar vad priset var, hittar du det i mejlen
+28. skriv en glosförhör av sidan jag fotade

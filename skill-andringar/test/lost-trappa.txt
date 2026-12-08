@@ -1,0 +1,7 @@
+description: "Opus planerar, Sonnet bygger, Opus ger råd när Sonnet kör fast och tar över om det behövs (Linus har inte Fable). Ersätter opus-sonnet-fable, planering-bygg-radgivare och plan-bygg. Använd vid /trappa, /plan-opus, /plan-X (Y), \"opus planerar, sonnet bygger\" eller \"planera med X och bygg med Y\"."
+Bara du som orkestratör kan starta agenter. Sonnet-agenter kan inte starta egna underagenter, så Haiku-agenter startas av dig, bredvid Sonnet-agenterna.
+- Haiku får BARA göra enkla, mekaniska deluppgifter som har ett enda rätt svar och knappt går att missförstå eller göra fel. Exempel: köra ett färdigt skript och lämna rå utdata, kopiera eller plocka ut exakta värden ur en fil eller sida, kontrollera att fält följer en fast regel (SKU-format, taggprefix), bocka av ja eller nej mot en färdig checklista.
+- Haiku får ALDRIG skriva text (Lovable-prompter, kundtexter, mejl, skillregler), tolka, bedöma, sammanfatta med omdöme, fatta beslut om design, fakta eller pris, eller ändra något i Lovable, Shopify eller DNS.
+- Använd Haiku bara när deluppgiften innebär mycket läsning, så att den håller stora mängder text borta från dyrare agenter. Små uppgifter gör Sonnet-agenten eller du själv, eftersom varje ny agent har en startkostnad.
+- Du kontrollerar alltid Haikus resultat innan det används. Vid minsta tvekan startar du en Sonnet-agent som gör om uppgiften.
+- Uppdraget till Haiku ska vara exakt: vad, var och vilket svarsformat. Inga öppna frågor.

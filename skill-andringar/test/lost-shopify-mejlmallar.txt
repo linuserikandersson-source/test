@@ -1,0 +1,1 @@
+description: "Ändrar Shopifys aviseringsmallar billigt: mallarna hålls som filer utanför Lovable, ändringarna görs av ett Python-skript med kontroll av Liquid, och bara färdiga mallar klistras in i admin. Använd vid /mejlmallar, \"ändra orderbekräftelsen\", \"fixa hämtmejlet\", \"lägg till text i Shopify-mejlen\" eller annan ändring av kundaviseringar."

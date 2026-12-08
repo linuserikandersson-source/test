@@ -1,0 +1,8 @@
+description: "Planerar och kontrollerar flytten av en lanserad kundsajt från Linus Lovable-arbetsplats till kundens egen, så att domän, hemligheter och formulär fungerar efteråt, och skriver slutmejlet."
+Alla kunder står i ~/Hemsida/kunder/kunder.md. En kund har en mapp ~/Hemsida/kunder/<Firma>/. Läs i den här ordningen innan du gör något: kundkort.md (allt vi vet, med källa och datum), logg.md (vad som hänt och var du fortsätter), fragor.md (obesvarade frågor till kunden) och kundens Gmail-tråd (search_threads from:<adress> OR to:<adress>, get_thread). Fråga aldrig om sådant som redan står där eller i tråden.
+- Nytt från kunden (svar, fakta, beslut): in i kundkortet med källa och datum, frågan bort ur fragor.md, en rad i logg.md.
+- Ny fråga till kunden: in i fragor.md (fråga | varför | hindrar | ställd). Ställs den i ett mejl: skriv datum och mejlfil som ställd.
+- Uppgifter om en kund skrivs bara i den kundens mapp, aldrig i skills, regler eller en annan kunds mapp.
+- Skapas eller uppdateras en kundmapp: leta först efter frågelistor och mejl som redan skickats till kunden (projekttrådar, uppladdningar i _uppladdning/, Gmail-utkast och skickade mejl) och för in varje fråga i fragor.md. Hittas ingen: fråga Linus om det finns en innan fragor.md kallas komplett. fragor.md har alla frågor till kunden, inte bara granskningsfynd.
+## Första testfall
+Projektpartner AB (projektpartnerab.se, A 185.158.133.1 Lovable, MX 10 projektpartnerab-se.mail.protection.outlook.com). Där återstår bara flytten till en annan Lovable-arbetsplats. Rör inte MX: mejlet ligger hos Microsoft. Läget står i ~/Hemsida/kunder/Projektpartner/logg.md.

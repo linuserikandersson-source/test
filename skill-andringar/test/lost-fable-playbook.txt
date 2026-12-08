@@ -1,0 +1,3 @@
+description: "Arbetssätt för varje uppgift: planera innan start, dela upp i steg, kontrollera resultatet innan det kallas klart, och undvik de vanligaste misstagen. Läs den i början av varje uppgift."
+- **Hålla med för att vara trevlig.** Har Linus fel, säg det och förklara varför. Vik dig inte utan ny information.
+- **Slösa krediter.** Inga onödiga underagenter, omkörningar eller varianter. Följ skillen kreditdisciplin.

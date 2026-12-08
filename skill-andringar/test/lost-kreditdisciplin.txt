@@ -1,0 +1,4 @@
+description: "Regler som håller nere Linus kredit- och tokenförbrukning. Läs den innan du startar en uppgiftssession, spawnar en underagent, väljer modell, läser stora filer, kör en byggkoll eller genererar flera varianter av något. Gäller alla flerstegsuppgifter, särskilt Lovable- och Shopify-projekt och matte-pluginen."
+`mcp__dispatch__start_task` **ignorerar sin `model`-parameter**. Uppgifter startade den vägen ärver den anropande sessionens modell, alltså ofta Opus, även när sonnet anges. Bekräftat med två tester.
+- Haiku får BARA göra enkla, mekaniska deluppgifter som har ett enda rätt svar och knappt går att missförstå eller göra fel. Exempel: köra ett färdigt skript och lämna rå utdata, kopiera eller plocka ut exakta värden ur en fil eller sida, kontrollera att fält följer en fast regel (SKU-format, taggprefix), bocka av ja eller nej mot en färdig checklista.
+Det här är det största enskilda spararen i själva arbetet.
