@@ -1,0 +1,19 @@
+--- originals/shopify-mejlmallar/SKILL.md	2026-12-08 09:43:45.361717198 +0000
++++ nya/shopify-mejlmallar/SKILL.md	2026-12-08 09:43:45.457330288 +0000
+@@ -1,6 +1,6 @@
+ ---
+ name: "shopify-mejlmallar"
+-description: "Ändrar Shopifys aviseringsmallar billigt: mallarna hålls som filer utanför Lovable, ändringarna görs av ett Python-skript med kontroll av Liquid, och bara färdiga mallar klistras in i admin. Använd vid /mejlmallar, \"ändra orderbekräftelsen\", \"fixa hämtmejlet\", \"lägg till text i Shopify-mejlen\" eller annan ändring av kundaviseringar."
++description: "Ändrar Shopifys aviseringsmallar billigt: mallarna hålls som filer utanför Lovable, ändringarna görs av ett Python-skript med kontroll av Liquid, och bara färdiga mallar klistras in i admin. Använd vid /mejlmallar, \"ändra orderbekräftelsen\", \"fixa hämtmejlet\", \"lägg till text i Shopify-mejlen\", \"fel adress i mejlen\" eller annan ändring av kundmejl och aviseringar från Shopify, även när bara en enskild mening ska ändras."
+ ---
+ 
+ # Shopifys mejlmallar, billigt
+@@ -25,6 +25,8 @@
+ 
+ ## Arbetsgången
+ 
++Om uppdraget är en enda liten textändring i en enda mall, hoppa över skriptet: ändra direkt i filen, kontrollera att Liquid-taggarna balanserar och klistra in. Skript och tester lönar sig först när samma ändring ska göras i flera mallar eller språk.
++
+ **1. Mallarna är filer.** En fil per mall och språk, `<mall>.<sprak>.liquid`.
+ 
+ Saknas filerna, hämta ut dem en gång från malleditorns HTML-läge. Gör det aldrig mitt i en pågående ändring, då fångas ett halvfärdigt läge. Verifiera att varje fil är komplett och inte avklippt. En avklippt fil som blir sanningen är värre än ingen fil alls.

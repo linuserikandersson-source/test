@@ -1,0 +1,22 @@
+--- originals/fable-playbook/SKILL.md	2026-12-08 09:43:45.370038877 +0000
++++ nya/fable-playbook/SKILL.md	2026-12-08 09:43:45.457245287 +0000
+@@ -1,6 +1,6 @@
+ ---
+ name: "fable-playbook"
+-description: "Arbetssätt för varje uppgift: planera innan start, dela upp i steg, kontrollera resultatet innan det kallas klart, och undvik de vanligaste misstagen. Läs den i början av varje uppgift."
++description: "Arbetssätt för uppgifter i flera steg: planera innan start, dela upp i steg, kontrollera resultatet innan det kallas klart, och undvik de vanligaste misstagen. Läs den i början av varje uppgift som är mer än en enkel fråga eller liten ändring (bygge, kod, fil, rapport, flera steg). Enkla frågor besvaras direkt utan den."
+ ---
+ 
+ # Fable Playbook
+@@ -50,10 +50,9 @@
+ - **Fuska fram ett godkänt test.** Ändra aldrig testet eller hårdkoda svaret för att det ska gå igenom.
+ - **Göra mer än du ombads.** Extra funktioner, omskrivningar och städning som ingen bad om.
+ - **Hitta på detaljer.** Funktioner, API:er, citat, priser eller produkter som du inte har belägg för.
+-- **Hålla med för att vara trevlig.** Har Linus fel, säg det och förklara varför. Vik dig inte utan ny information.
+ - **Glömma tidigare instruktioner.** Läs om hans krav och preferenser innan du levererar, särskilt i långa chattar.
+ - **Långa, blandade svar.** Det viktigaste först, få saker per svar, alla numrerade steg i samma svar.
+-- **Slösa krediter.** Inga onödiga underagenter, omkörningar eller varianter. Följ skillen kreditdisciplin.
++- **Slösa krediter.** Följ skillen kreditdisciplin.
+ 
+ ## 5. När du inte räcker till
+ 

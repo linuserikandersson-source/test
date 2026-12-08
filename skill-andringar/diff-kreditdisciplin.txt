@@ -1,0 +1,37 @@
+--- originals/kreditdisciplin/SKILL.md	2026-12-08 09:43:45.358068310 +0000
++++ nya/kreditdisciplin/SKILL.md	2026-12-08 09:43:45.457092928 +0000
+@@ -1,6 +1,6 @@
+ ---
+ name: "kreditdisciplin"
+-description: "Regler som håller nere Linus kredit- och tokenförbrukning. Läs den innan du startar en uppgiftssession, spawnar en underagent, väljer modell, läser stora filer, kör en byggkoll eller genererar flera varianter av något. Gäller alla flerstegsuppgifter, särskilt Lovable- och Shopify-projekt och matte-pluginen."
++description: "Regler som håller nere Linus kredit- och tokenförbrukning. Läs den innan du startar en uppgiftssession, spawnar en underagent, väljer modell, läser stora filer, kör en byggkoll, genererar flera varianter av något eller läser långa chattar och transkript. Gäller alla flerstegsuppgifter, särskilt Lovable- och Shopify-projekt och matte-pluginen. Gäller inte korta enstegsfrågor: svara direkt på dem."
+ ---
+ 
+ # Kreditdisciplin
+@@ -9,7 +9,7 @@
+ 
+ ## 1. Modellen måste sättas där den biter
+ 
+-`mcp__dispatch__start_task` **ignorerar sin `model`-parameter**. Uppgifter startade den vägen ärver den anropande sessionens modell, alltså ofta Opus, även när sonnet anges. Bekräftat med två tester.
++`mcp__dispatch__start_task` **ignorerade sin `model`-parameter** när detta testades (två tester): uppgifter startade den vägen ärvde den anropande sessionens modell, ofta Opus. Det gäller bara i Dispatch och kan ha ändrats, så kontrollera vilken modell en uppgift faktiskt fick första gången du använder verktyget.
+ 
+ **Agent-verktygets `model`-parameter fungerar.** Använd den. Planera i chatten, bygg i en agent med `model: "sonnet"`. En Sonnet-agent når också den inbyggda webbläsaren.
+ 
+@@ -18,7 +18,7 @@
+ Fable är dyrast. Bara när något kört fast, och fråga först.
+ 
+ **Haiku-agenter.** Bara chefen i Dispatch (Opus) kan starta agenter. Sonnet-agenter kan inte starta egna underagenter. Haiku-agenter startas därför av chefen, bredvid Sonnet-agenterna.
+-- Haiku får BARA göra enkla, mekaniska deluppgifter som har ett enda rätt svar och knappt går att missförstå eller göra fel. Exempel: köra ett färdigt skript och lämna rå utdata, kopiera eller plocka ut exakta värden ur en fil eller sida, kontrollera att fält följer en fast regel (SKU-format, taggprefix), bocka av ja eller nej mot en färdig checklista.
++- Haiku (den enda fullständiga regeln, andra skills hänvisar hit) får BARA göra enkla, mekaniska deluppgifter som har ett enda rätt svar och knappt går att missförstå eller göra fel. Exempel: köra ett färdigt skript och lämna rå utdata, kopiera eller plocka ut exakta värden ur en fil eller sida, kontrollera att fält följer en fast regel (SKU-format, taggprefix), bocka av ja eller nej mot en färdig checklista.
+ - Haiku får ALDRIG skriva text (Lovable-prompter, kundtexter, mejl, skillregler), tolka, bedöma, sammanfatta med omdöme, fatta beslut om design, fakta eller pris, eller ändra något i Lovable, Shopify eller DNS.
+ - Använd Haiku bara när deluppgiften innebär mycket läsning, så att den håller stora mängder text borta från dyrare agenter. Små uppgifter gör Sonnet-agenten eller chefen själv, eftersom varje ny agent har en startkostnad.
+ - Den som delegerar kontrollerar alltid Haikus resultat innan det används. Vid minsta tvekan gör Sonnet om uppgiften.
+@@ -26,7 +26,7 @@
+ 
+ ## 2. Läs aldrig mer än du behöver
+ 
+-Det här är det största enskilda spararen i själva arbetet.
++Det här är det största enskilda spararen i själva arbetet. Samma gäller dig själv: har du läst en stor fil en gång, läs inte om den utan skäl, och läs långa filer i delar eller sök i dem.
+ 
+ **Låt skript läsa, inte agenter.** Ett skript är en liten textfil med instruktioner, oftast Python, som datorn kör. Skillnaden: läser en agent en fil på 230 000 tecken hamnar hela innehållet i dess sammanhang och kostar därefter. Låter man ett skript läsa filen och agenten bara titta på utskriften, till exempel "tre ändringar hittade, alla tester gröna", kostar samma arbete nästan ingenting. Finns ett skript redan, använd det. Ska samma sak göras om flera gånger, bygg ett.
+ 

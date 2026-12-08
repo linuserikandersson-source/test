@@ -1,0 +1,40 @@
+--- originals/agaroverforing/SKILL.md	2026-12-08 09:43:45.354335079 +0000
++++ nya/agaroverforing/SKILL.md	2026-12-08 09:43:45.456993103 +0000
+@@ -1,6 +1,6 @@
+ ---
+ name: "agaroverforing"
+-description: "Planerar och kontrollerar flytten av en lanserad kundsajt från Linus Lovable-arbetsplats till kundens egen, så att domän, hemligheter och formulär fungerar efteråt, och skriver slutmejlet."
++description: "Planerar och kontrollerar flytten av en lanserad kundsajt från Linus Lovable-arbetsplats till kundens egen, så att domän, hemligheter och formulär fungerar efteråt, och skriver kundmejl och slutmejl. Använd vid /agaroverforing och när en lanserad kund ska \"få sajten på sitt eget konto\", \"flytta projektet till kunden\", \"överlämna sajten\" eller \"ägaröverföring\"."
+ ---
+ 
+ Version 2026-12-06. Enda källan: ~/Hemsida/skills/agaroverforing/SKILL.md. Ändra här och ladda upp till claude.ai.
+@@ -12,12 +12,12 @@
+ Du är planerare och kontrollant. Linus och kunden gör flytten. Du inventerar före, ger steglista och kontrollerar efter. Kundmejl skapas som Gmail-utkast (create_draft, to = kontaktpersonens mejl ur kundkortet, ren text, includeSignature: false) och samma text sparas i `mejl/ÅÅÅÅ-MM-DD-<typ>.md` som logg. Skicka aldrig (ingen send_message, reply eller forward). Linus skickar alla mejl själv. Visa texten och viewUrl för Linus.
+ 
+ ## Kundmappen (samma i alla hemsideskills)
+-Alla kunder står i ~/Hemsida/kunder/kunder.md. En kund har en mapp ~/Hemsida/kunder/<Firma>/. Läs i den här ordningen innan du gör något: kundkort.md (allt vi vet, med källa och datum), logg.md (vad som hänt och var du fortsätter), fragor.md (obesvarade frågor till kunden) och kundens Gmail-tråd (search_threads from:<adress> OR to:<adress>, get_thread). Fråga aldrig om sådant som redan står där eller i tråden.
+-- Nytt från kunden (svar, fakta, beslut): in i kundkortet med källa och datum, frågan bort ur fragor.md, en rad i logg.md.
+-- Ny fråga till kunden: in i fragor.md (fråga | varför | hindrar | ställd). Ställs den i ett mejl: skriv datum och mejlfil som ställd.
++Kunderna står i ~/Hemsida/kunder/kunder.md, varje kund har mappen ~/Hemsida/kunder/<Firma>/. Läs först kundkort.md, logg.md, fragor.md och kundens Gmail-tråd (search_threads from:<adress> OR to:<adress>, get_thread), och fråga aldrig om sådant som redan står där.
++- Nytt från kunden: in i kundkortet med källa och datum, frågan bort ur fragor.md, en rad i logg.md.
++- Ny fråga: in i fragor.md (fråga | varför | hindrar | ställd), med datum och mejlfil när den ställts.
+ - Ändras status, kontaktperson, telefon, mejl eller antal öppna frågor: uppdatera också kundens rad i kunder.md.
+-- Uppgifter om en kund skrivs bara i den kundens mapp, aldrig i skills, regler eller en annan kunds mapp.
+-- Skapas eller uppdateras en kundmapp: leta först efter frågelistor och mejl som redan skickats till kunden (projekttrådar, uppladdningar i _uppladdning/, Gmail-utkast och skickade mejl) och för in varje fråga i fragor.md. Hittas ingen: fråga Linus om det finns en innan fragor.md kallas komplett. fragor.md har alla frågor till kunden, inte bara granskningsfynd.
++- Kunduppgifter skrivs bara i kundens egen mapp, aldrig i skills, regler eller en annan kunds mapp.
++- Skapas eller uppdateras en kundmapp: leta först efter frågelistor och mejl som redan skickats (projekttrådar, _uppladdning/, Gmail-utkast och skickade mejl) och för in dem i fragor.md. Hittas ingen: fråga Linus innan fragor.md kallas komplett.
+ 
+ ## Börja här
+ 
+@@ -93,9 +93,8 @@
+ - Kundmejlet och slutmejlet ligger som Gmail-utkast och i mejl/, fakturaunderlaget som fil i kundmappen och fältet Faktura är ifyllt.
+ - Kundkortet har Status `overlamnad` och logg.md har en rad per etapp.
+ 
+-## Första testfall
+-
+-Projektpartner AB (projektpartnerab.se, A 185.158.133.1 Lovable, MX 10 projektpartnerab-se.mail.protection.outlook.com). Där återstår bara flytten till en annan Lovable-arbetsplats. Rör inte MX: mejlet ligger hos Microsoft. Läget står i ~/Hemsida/kunder/Projektpartner/logg.md.
++## Första körningen hos en ny kund
++Läs kundens logg.md först: den visar vilka steg som redan är gjorda. Är mejlet hos kunden (MX pekar på Microsoft 365 eller liknande) rörs aldrig MX eller SPF på roten. Kundspecifika fall, till exempel vilken domän som återstår att flytta, står i kundens logg.md och aldrig här.
+ 
+ ## Avslut
+ 
